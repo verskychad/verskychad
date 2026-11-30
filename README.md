@@ -4,7 +4,7 @@
 - **Age:** 17 🎂  
 - **Country:** Poland 🇵🇱  
 - **Languages:** HTML, CSS, JavaScript 🎨 C#, C++ (just a bit), Python, Java ⚙️  
-- **Goal:** Be successfull in life, improve my coding skills and finish my dream projects 💻🚀  
+- **Goal:** Be successful in life, improve my coding skills and finish my dream projects 💻🚀  
 - **Currently working on:** A FNAF styled game created inside of Unity since March 2026 (my first big  solo-developeed game project!). More info coming really soon! 📚🔥  
 
 ## 🌐 Socials:
