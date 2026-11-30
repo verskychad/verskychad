@@ -1,11 +1,11 @@
 # 💫 About Me:
 
 - **Name:** Oliwier 👋  
-- **Age:** 16 🎂  
+- **Age:** 17 🎂  
 - **Country:** Poland 🇵🇱  
-- **Languages:** HTML, CSS, JavaScript 🎨 + a bit of Back-End ⚙️  
-- **Goal:** Improve my coding skills and become a professional developer 💻🚀  
-- **Currently working on:** Personal projects & learning new technologies 📚🔥  
+- **Languages:** HTML, CSS, JavaScript 🎨 C#, C++ (just a bit), Python, Java ⚙️  
+- **Goal:** Be successfull in life, improve my coding skills and finish my dream projects 💻🚀  
+- **Currently working on:** A FNAF styled game created inside of Unity since March 2026 (my first big  solo-developeed game project!). More info coming really soon! 📚🔥  
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/versky999) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@jewharasser) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/verskychadd) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/itzz_verskyy) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@verskychad)
@@ -15,6 +15,3 @@
 
   ## 💰 Buy me a coffee
   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/verskychad) 
-
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
